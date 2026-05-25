@@ -445,7 +445,7 @@ footer {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  gap: 6px;
+  gap: 3px;
 }
 
 .service-text h3 {
@@ -456,7 +456,7 @@ footer {
 
 .service-text .duration,
 .service-text .price {
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: bold;
   margin-top: 10px;
   color: #00ADB5;
@@ -464,10 +464,10 @@ footer {
 
 .service-text p {
   color: #EEEEEE;
-  font-size: 1.1rem;
-  margin: 5px 0;
-  text-align: justify;
-  line-height: 1.4;
+  font-size: 1rem;
+  margin: 1px 0;
+  text-align: left;
+  line-height: 1.5;
 }
 
 /* Barber section */
@@ -637,7 +637,6 @@ footer {
   }
 
   .marathon-directions {
-    border: solid red;
     text-align: right;
     display: flex;
     align-self: self-end;
@@ -647,7 +646,6 @@ footer {
   .marathon {
     justify-content: flex-start;
     margin-left: 0px;
-    border: solid pink;
   }
 
   .footer-wraper {
